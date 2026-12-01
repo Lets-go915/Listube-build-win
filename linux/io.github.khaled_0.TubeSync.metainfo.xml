@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.khaled_0.TubeSync</id>
+
+  <name>Syncara</name>
+  <summary>Sync YouTube playlists offline</summary>
+  <url type="homepage">https://syncara.khaled0.me</url>
+  <url type="bugtracker">https://github.com/khaled-0/Syncara/issues</url>
+  <url type="donation">https://patreon.com/khaled_0</url>
+  <url type="vcs-browser">https://github.com/khaled-0/Syncara/</url>
+  <url type="contribute">https://github.com/khaled-0/Syncara/pulls</url>
+
+  <branding>
+    <color type="primary" scheme_preference="light">#abcdfe</color>
+    <color type="primary" scheme_preference="dark">#3d4758</color>
+  </branding>
+
+  <metadata_license>FSFAP</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <content_rating type="oars-1.1" />
+
+
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </supports>
+
+  <keywords>
+    <keyword>YouTube</keyword>
+    <keyword>offline</keyword>
+    <keyword>music</keyword>
+    <keyword>video</keyword>
+    <keyword>download</keyword>
+    <keyword>playlist</keyword>
+    <keyword>player</keyword>
+    <keyword>Flutter</keyword>
+    <keyword>Dart</keyword>
+  </keywords>
+
+
+  <description>
+    <p>Tired of YouTube's limitations on offline playback? Syncara lets you download your favorite
+      playlists and listen to them anytime, anywhere. Enjoy your music and videos without an
+      internet connection, perfect for long commutes, flights, or simply relaxing offline.</p>
+    <p>Features:</p>
+    <ul>
+      <li>Offline downloads</li>
+      <li>Background playback</li>
+      <li>Fluid gesture navigation</li>
+    </ul>
+    <p>Look &amp; Feel:</p>
+    <ul>
+      <li>Follows modern material-3 interface design guidelines</li>
+      <li>Adaptive and responsive layout</li>
+    </ul>
+  </description>
+
+
+  <launchable type="desktop-id">io.github.khaled_0.TubeSync.desktop</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <image>
+        https://raw.githubusercontent.com/khaled-0/Syncara/refs/heads/main/docs/screenshots/linux_3.png</image>
+    </screenshot>
+    <screenshot>
+      <image>
+        https://raw.githubusercontent.com/khaled-0/Syncara/refs/heads/main/docs/screenshots/macos_1.png</image>
+    </screenshot>
+    <screenshot>
+      <image>
+        https://raw.githubusercontent.com/khaled-0/Syncara/refs/heads/main/docs/screenshots/linux_2.png</image>
+    </screenshot>
+    <screenshot>
+      <image>
+        https://raw.githubusercontent.com/khaled-0/Syncara/refs/heads/main/docs/screenshots/linux_1.png</image>
+    </screenshot>
+  </screenshots>
+
+  <developer id="spkhalad@gmail.com">
+    <name>Khaled</name>
+    <url>https://khaled.is-a.dev</url>
+  </developer>
+
+  <releases>
+    <release version="0.1.9" date="2025-12-31">
+      <description>
+        <p>Read the full changelog at Github</p>
+      </description>
+      <url>https://github.com/khaled-0/Syncara/releases</url>
+    </release>
+  </releases>
+</component>

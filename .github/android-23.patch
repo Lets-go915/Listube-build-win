@@ -1,0 +1,45 @@
+diff --git a/android/app/build.gradle b/android/app/build.gradle
+--- a/android/app/build.gradle
++++ b/android/app/build.gradle
+@@ -6,8 +6,8 @@ plugins {
+ 
+ android {
+     namespace = "syncara.app"
+-    compileSdk = flutter.compileSdkVersion
+-    ndkVersion = flutter.ndkVersion
++    compileSdk = 36
++    ndkVersion = "27.0.12077973"
+ 
+     compileOptions {
+         sourceCompatibility = JavaVersion.VERSION_17
+@@ -29,7 +29,7 @@ android {
+     defaultConfig {
+         applicationId = "syncara.app"
+ 
+-        minSdk = flutter.minSdkVersion
++        minSdk = 23
+         targetSdk = flutter.targetSdkVersion
+ 
+         versionCode = flutter.versionCode
+diff --git a/pubspec.yaml b/pubspec.yaml
+index 7809823..83ca5d4 100644
+--- a/pubspec.yaml
++++ b/pubspec.yaml
+@@ -20,7 +20,7 @@ version: 0.1.10+11
+
+ environment:
+   sdk: ^3.8.1
+-  flutter: 3.38.7
++  flutter: 3.32.8
+
+ # Dependencies specify other packages that your package needs in order to work.
+ # To automatically upgrade your package dependencies to the latest versions
+@@ -97,7 +97,7 @@ dev_dependencies:
+   # package. See that file for information about deactivating specific lint
+   # rules and activating additional ones.
+   flutter_lints: ^6.0.0
+-  test: ^1.26.3
++
+
+ # For information on the generic Dart part of this file, see the
+ # following page: https://dart.dev/tools/pub/pubspec
