@@ -1,13 +1,14 @@
+
 name: Build Windows App
 
 on:
   push:
     branches: [ main, master ]
-  workflow_dispatch: # This adds the "Run workflow" button in the GitHub GUI
+  workflow_dispatch:
 
 jobs:
   build:
-    runs-on: windows-latest
+    runs-on: windows-2022  # Changed from windows-latest to avoid toolchain errors
 
     steps:
     - uses: actions/checkout@v4
